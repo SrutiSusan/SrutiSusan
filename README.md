@@ -24,7 +24,7 @@ My technical background gives me a practical understanding of how systems, acces
 ## 📁 Repositories
 | Repository | Description |
 |---|---|
-| [ecommerce-risk-register] | Sample risk register and ISO 27001 gap assessment for a hypothetical pharmacy ecommerce site |
+| [ecommerce-risk-register](https://github.com/SrutiSusan/ecommerce-risk-register) | Sample risk register and ISO 27001 gap assessment for a hypothetical pharmacy ecommerce site |
 | [grc-it-audit-learning](https://github.com/SrutiSusan/grc-it-audit-learning) | Gap assessment templates, audit checklists and my own ISO 27001 notes |
 | [certification-journey](https://github.com/SrutiSusan/certification-journey) | My own summaries and study notes for ISO 27001 and ISO 42001 |
 | [cybersecurity-fundamentals](https://github.com/SrutiSusan/cybersecurity-fundamentals) | Core cybersecurity concepts supporting GRC practice |
